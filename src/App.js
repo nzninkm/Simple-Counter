@@ -1,10 +1,8 @@
-
+import React, {useState} from "react";
 import styles from './App.module.css';
-import {useState} from "react";
+import Counter from "./components/Counter";
+import "./App.css";
 
-function Counter(props) {
-    return null;
-}
 
 const App = () => {
     const [count, setCount] = useState(0);
@@ -26,7 +24,8 @@ const App = () => {
         <header className={styles.AppHeader}>
             <h1 style={myStyle}>شمارنده من</h1>
         </header>
-        <Counter inc={increaseCount} dec={decreaseCount} reset={resetCount} count={count}/>
+        <Counter inc={increaseCount} dec={decreaseCount} rest={resetCount} count={count}/>
     </div>
 
 }
+export default App;

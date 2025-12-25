@@ -1,4 +1,4 @@
-import PropTypes from 'pop-types';
+import PropTypes from 'prop-types';
 
 const Counter = ({inc, dec, rest, count}) => {
     return (
